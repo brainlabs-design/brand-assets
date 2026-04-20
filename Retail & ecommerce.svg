@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.69897 9.5415C6.82519 9.71859 9.8505 10.3273 12.5667 12.8729C15.4374 15.5623 16.2103 18.7609 16.4311 19.8677C17.6236 26.2427 18.8271 32.6066 20.0195 38.9816C20.3066 40.4979 21.6205 41.5936 23.1663 41.5936H51.1559C52.4809 41.5936 53.6623 40.7746 54.1371 39.5461L60.9275 21.9484C61.336 20.897 60.5521 19.757 59.4259 19.757C45.0943 19.7902 30.7627 19.8234 16.4311 19.8566" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18.9043 50.603C16.6408 49.9168 14.2449 51.2007 13.5714 53.4696C12.8868 55.7385 14.1676 58.1402 16.431 58.8153C18.6945 59.5015 21.0905 58.2176 21.764 55.9488C22.4485 53.6799 21.1678 51.2782 18.9043 50.603Z" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.5037 54.72H49.1132" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.3774 41.0293L18.8269 50.4258" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.0134 19.8345V41.5936" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.176 41.5936V19.8345" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50.2173 19.7793V41.5938" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M57.5377 30.7141H18.4626" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54.634 50.603C52.3706 49.9168 49.9746 51.2007 49.3011 53.4696C48.6165 55.7385 49.8973 58.1402 52.1608 58.8153C54.4242 59.5015 56.8202 58.2176 57.4937 55.9488C58.1783 53.6799 56.8975 51.2782 54.634 50.603Z" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.69883 13.4154C7.74164 13.4154 9.39766 11.7554 9.39766 9.70769C9.39766 7.65999 7.74164 6 5.69883 6C3.65602 6 2 7.65999 2 9.70769C2 11.7554 3.65602 13.4154 5.69883 13.4154Z" fill="black"/>
+</svg>
